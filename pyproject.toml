@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ragquan"
+version = "0.1.0"
+description = "Point-in-time SEC EDGAR RAG and NLI faithfulness gating for quantitative equity backtesting."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26",
+    "pandas>=2.1",
+    "scipy>=1.11",
+    "pyarrow>=14.0",
+    "beautifulsoup4>=4.12",
+    "requests>=2.31",
+    "yfinance>=0.2.40",
+    "nbformat>=5.9",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+gpu = [
+    "torch>=2.2",
+    "transformers>=4.45",
+    "accelerate>=0.34",
+    "bitsandbytes>=0.43",
+    "sentence-transformers>=3.0",
+    "sentencepiece>=0.2",
+    "protobuf>=4.25",
+]
+
+[tool.setuptools]
+packages = ["shared"]
+
+[tool.pytest.ini_options]
+pythonpath = [".", "01_hallucination_nli"]
+testpaths = ["tests"]

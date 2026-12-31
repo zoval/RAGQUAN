@@ -1,0 +1,19 @@
+# Core CPU and quantitative backtesting dependencies
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+pyarrow>=14.0
+beautifulsoup4>=4.12
+requests>=2.31
+yfinance>=0.2.40
+nbformat>=5.9
+pytest>=8.0
+
+# Colab Pro / GPU dependencies for retrieval, LLM extraction, and NLI verification
+torch>=2.2
+transformers>=4.45
+accelerate>=0.34
+bitsandbytes>=0.43
+sentence-transformers>=3.0
+sentencepiece>=0.2
+protobuf>=4.25
